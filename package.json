@@ -13,7 +13,7 @@
   },
   "type": "module",
   "engines": {
-    "node": ">=26.13.1"
+    "node": ">=26.14.0"
   },
   "scripts": {
     "dev": "astro dev",
@@ -41,7 +41,7 @@
   },
   "overrides": {
     "miniflare": {
-      "ws": "8.23.0"
+      "ws": "8.23.1"
     }
   }
 }
