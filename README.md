@@ -25,7 +25,7 @@ and security headers.
 
 ## Run locally
 
-Requires Node.js 26 (see `.nvmrc`).
+Requires Node.js 26.14.0 or newer (see `.nvmrc`).
 
 ```bash
 npm ci
