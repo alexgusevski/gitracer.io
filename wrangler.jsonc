@@ -3,6 +3,7 @@
   // Static GitRacer: prerendered pages in ./dist plus a tiny router (worker/index.js).
   // No D1, R2, KV, secrets or outbound fetches.
   "name": "gitracer",
+  "tail_consumers": [{ "service": "bot-tail" }],
   "main": "worker/index.js",
   "compatibility_date": "2026-08-13",
   "workers_dev": false,
